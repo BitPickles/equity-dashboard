@@ -69,7 +69,7 @@
     }
   ],
   "notes": "【机制说明】Pendle 于 2026-01-29 从 vePENDLE 切换至 sPENDLE 模式，80% 协议收入回购 PENDLE 并分配给 sPENDLE 持有者。sPENDLE 有 14天解锁冷却期，或支付 5% 费用即时赎回。",
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-11-28",
   "return_data": {
     "has_returns": true,
     "shareholder_yield_percent": 7.92,
@@ -100,10 +100,10 @@
   "market_data": {
     "tvl": 2092670655.1775405,
     "tvl_updated": "2026-03-27T01:01:12.358Z",
-    "price_usd": 1.22,
-    "circulating_market_cap": 212594593,
-    "circulating_supply": 174188340.71037942,
-    "price_updated_at": "2026-11-27T22:33:48.189581+00:00"
+    "price_usd": 1.16,
+    "circulating_market_cap": 201551720,
+    "circulating_supply": 174189365.23594153,
+    "price_updated_at": "2026-11-28T22:31:14.592969+00:00"
   },
   "return_status": "active",
   "confidence_reason": {

@@ -1,12 +1,12 @@
 {
   "protocol": "pendle",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "income_statement": {
     "revenue": {
       "entity_type": "app",
       "revenue_included": {
-        "protocol_fees_usd_365d": 11096856.0,
-        "total_usd_365d": 11096856.0
+        "protocol_fees_usd_365d": 11045611.0,
+        "total_usd_365d": 11045611.0
       },
       "revenue_excluded": {
         "lp_market_making": {
@@ -20,22 +20,22 @@
       },
       "by_period": {
         "7d": {
-          "total_usd": 78396.0
+          "total_usd": 75416.0
         },
         "30d": {
-          "total_usd": 558140.0
+          "total_usd": 551892.0
         },
         "90d": {
-          "total_usd": 1562241.0
+          "total_usd": 1560140.0
         },
         "365d": {
-          "total_usd": 11096856.0
+          "total_usd": 11045611.0
         }
       }
     },
     "gross_profit": {
       "lp_share_cost_usd_365d": null,
-      "gross_profit_usd_365d": 11096856.0,
+      "gross_profit_usd_365d": 11045611.0,
       "calculation_note": "DefiLlama dailyRevenue 为协议净收入（YT 费 + Swap 费归协议），毛利 = 收入"
     },
     "token_emission_cost": {
@@ -46,7 +46,7 @@
       "calculation_note": "PENDLE 无持续大额增发（价值回馈以协议收入回购分发为主），不涉及增发成本"
     },
     "net_income": {
-      "net_income_usd_365d": 11096856.0,
+      "net_income_usd_365d": 11045611.0,
       "operating_cost_usd_365d": null,
       "calculation_note": "净利润 = 协议净收入；80% 回购分发 sPENDLE 计入股东回报，20% 留存 treasury"
     },
@@ -62,7 +62,7 @@
         "mechanism": "sPENDLE 回购+分发（80% 协议收入）",
         "type": "yield",
         "usd_365d": 18665264,
-        "yield_percent": 8.7797,
+        "yield_percent": 9.2608,
         "verified": "partial",
         "note": "80% 协议收入回购 PENDLE → 分给 sPENDLE 质押者 🟢（2026-01-29 起 sPENDLE 时代，14 天解锁冷却或 5% 即时赎回费）；多链无单一 buyback executor，依赖 DefiLlama 聚合，80% 比例无法链上独立验证"
       }
@@ -71,77 +71,77 @@
       "destroy_usd_365d": null,
       "yield_usd_365d": 18665264,
       "destroy_yield_percent": null,
-      "yield_yield_percent": 8.7797,
+      "yield_yield_percent": 9.2608,
       "shareholder_returns_usd_365d": 18665264,
-      "shareholder_yield_percent": 8.7797
+      "shareholder_yield_percent": 9.2608
     },
     "by_period": {
       "7d": {
-        "revenue_usd": 78396.0,
-        "shareholder_returns_usd": 131864.56,
-        "destroy_usd": 131864.56,
+        "revenue_usd": 75416.0,
+        "shareholder_returns_usd": 127440.62,
+        "destroy_usd": 127440.62,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 3.2342,
-        "buyback_yield_percent": 3.2342,
+        "shareholder_yield_percent": 3.297,
+        "buyback_yield_percent": 3.297,
         "dividend_yield_percent": 0.0,
-        "payout_ratio": 1.682,
+        "payout_ratio": 1.6898,
         "status": "active",
         "source": "defillama"
       },
       "30d": {
-        "revenue_usd": 558140.0,
-        "shareholder_returns_usd": 938809.2,
-        "destroy_usd": 938809.2,
+        "revenue_usd": 551892.0,
+        "shareholder_returns_usd": 932606.61,
+        "destroy_usd": 932606.61,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 5.3728,
-        "buyback_yield_percent": 5.3728,
+        "shareholder_yield_percent": 5.6297,
+        "buyback_yield_percent": 5.6297,
         "dividend_yield_percent": 0.0,
-        "payout_ratio": 1.682,
+        "payout_ratio": 1.6898,
         "status": "active",
         "source": "defillama"
       },
       "90d": {
-        "revenue_usd": 1562241.0,
-        "shareholder_returns_usd": 2627738.95,
-        "destroy_usd": 2627738.95,
+        "revenue_usd": 1560140.0,
+        "shareholder_returns_usd": 2636379.73,
+        "destroy_usd": 2636379.73,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 5.0128,
-        "buyback_yield_percent": 5.0128,
+        "shareholder_yield_percent": 5.3048,
+        "buyback_yield_percent": 5.3048,
         "dividend_yield_percent": 0.0,
-        "payout_ratio": 1.682,
+        "payout_ratio": 1.6898,
         "status": "active",
         "source": "defillama"
       },
       "365d": {
-        "revenue_usd": 11096856.0,
+        "revenue_usd": 11045611.0,
         "shareholder_returns_usd": 18665264,
         "destroy_usd": 18665264,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 8.7797,
-        "buyback_yield_percent": 8.7797,
+        "shareholder_yield_percent": 9.2608,
+        "buyback_yield_percent": 9.2608,
         "dividend_yield_percent": 0.0,
-        "payout_ratio": 1.682,
+        "payout_ratio": 1.6898,
         "status": "active",
         "source": "defillama"
       }
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 212594593,
+    "market_cap_usd": 201551720,
     "tvl_usd": 2092670655.1775405,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
-    "pe": 11.3899,
-    "ps": 19.1581,
+    "pe": 10.7982,
+    "ps": 18.2472,
     "pb": null,
     "ev_revenue": null,
-    "payout_ratio": 1.682
+    "payout_ratio": 1.6898
   },
   "verification": {
-    "method": "净利 = DefiLlama dailyRevenue 365d $11,096,856；股东回报 = dailyHoldersRevenue 365d $18,665,264（80% 口径 🟢，sPENDLE 时代 2026-01-29 起，payout_ratio=0.8）；tev-records 365d 合计 $9,240,483 交叉核对",
+    "method": "净利 = DefiLlama dailyRevenue 365d $11,045,611；股东回报 = dailyHoldersRevenue 365d $18,665,264（80% 口径 🟢，sPENDLE 时代 2026-01-29 起，payout_ratio=0.8）；tev-records 365d 合计 $9,240,483 交叉核对",
     "status": "partial",
-    "last_checked": "2026-11-28"
+    "last_checked": "2026-11-29"
   }
 }

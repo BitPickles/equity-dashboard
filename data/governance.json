@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-27T22:45:00.476008+00:00",
-  "total": 289,
-  "active_count": 27,
+  "updated_at": "2026-11-28T22:42:22.175766+00:00",
+  "total": 290,
+  "active_count": 28,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4331,6 +4331,21 @@
       "tev_keywords": [],
       "summary_en": "MIP 137 – List MidnightAdapter in Morpho Registry",
       "summary_zh": "MIP 137 – List MidnightAdapter in Morpho Registry",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Aave",
+      "title": "[ARFC] Collateral Factor Update for Coinbase Tokenized Equities on Base",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0xc477e52b43154d7cd9fa799e2af87d3fce389172a3da1a21126e8dd926587b66",
+      "created": 1795891899,
+      "end": 1796237499,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "[ARFC] Collateral Factor Update for Coinbase Tokenized Equities on Base",
+      "summary_zh": "[ARFC] Collateral Factor Update for Coinbase Tokenized Equities on Base",
       "analysis_zh": "",
       "translation": "source"
     }
