@@ -1,14 +1,14 @@
 {
   "protocol": "bnb",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "income_statement": {
     "revenue": {
       "entity_type": "platform_token",
       "revenue_included": {
-        "burn_usd_365d": 3318411779.6,
-        "staking_rewards_usd_365d": 1239706444.93,
+        "burn_usd_365d": 3308993990.67,
+        "staking_rewards_usd_365d": 1236177174.8,
         "launchpad_launchpool_usd_365d": null,
-        "total_usd_365d": 4558118224.53
+        "total_usd_365d": 4545171165.47
       },
       "revenue_excluded": {
         "fees": {
@@ -18,16 +18,16 @@
       "growth_yoy_percent": null,
       "by_period": {
         "7d": {
-          "total_usd": 87192485.63
+          "total_usd": 86945347.4
         },
         "30d": {
-          "total_usd": 373682081.3
+          "total_usd": 372622917.42
         },
         "90d": {
-          "total_usd": 1123320432.39
+          "total_usd": 1120084663.54
         },
         "365d": {
-          "total_usd": 4558118224.53
+          "total_usd": 4545171165.47
         }
       },
       "source": {
@@ -37,7 +37,7 @@
     },
     "gross_profit": {
       "lp_share_cost_usd_365d": null,
-      "gross_profit_usd_365d": 4558118224.53,
+      "gross_profit_usd_365d": 4545171165.47,
       "calculation_note": "平台币无 LP 分润成本，毛利 = 收入（赋能总额）"
     },
     "token_emission_cost": {
@@ -48,7 +48,7 @@
       "calculation_note": "BNB 无代币增发（总供应递减：Auto-Burn 目标 100M），不涉及增发成本"
     },
     "net_income": {
-      "net_income_usd_365d": 4558118224.53,
+      "net_income_usd_365d": 4545171165.47,
       "operating_cost_usd_365d": null,
       "calculation_note": "平台币：净利 = 收入 = 股东回报（赋能口径，无成本模型）"
     },
@@ -63,72 +63,72 @@
       {
         "mechanism": "Auto-Burn（季度）",
         "type": "destroy",
-        "usd_365d": 3306758877.46,
-        "yield_percent": 4.5612
+        "usd_365d": 3297401653.76,
+        "yield_percent": 4.5613
       },
       {
         "mechanism": "BEP-95 实时销毁",
         "type": "destroy",
-        "usd_365d": 11652902.14,
-        "yield_percent": 0.0161
+        "usd_365d": 11592336.91,
+        "yield_percent": 0.016
       },
       {
         "mechanism": "aBNB 打新+质押",
         "type": "yield",
-        "usd_365d": 1239706444.93,
+        "usd_365d": 1236177174.8,
         "yield_percent": 1.71
       }
     ],
     "summary": {
-      "destroy_usd_365d": 3318411779.6,
-      "yield_usd_365d": 1239706444.93,
+      "destroy_usd_365d": 3308993990.67,
+      "yield_usd_365d": 1236177174.8,
       "destroy_yield_percent": 4.5773,
       "yield_yield_percent": 1.71,
-      "shareholder_returns_usd_365d": 4558118224.53,
+      "shareholder_returns_usd_365d": 4545171165.47,
       "shareholder_yield_percent": 6.2873
     },
     "by_period": {
       "7d": {
-        "revenue_usd": 87192485.63,
-        "shareholder_returns_usd": 87192485.63,
-        "destroy_usd": 63417293.54,
-        "yield_usd": 23775192.09,
-        "shareholder_yield_percent": 6.2712,
-        "buyback_yield_percent": 4.5612,
+        "revenue_usd": 86945347.4,
+        "shareholder_returns_usd": 86945347.4,
+        "destroy_usd": 63237839.94,
+        "yield_usd": 23707507.46,
+        "shareholder_yield_percent": 6.2713,
+        "buyback_yield_percent": 4.5613,
         "dividend_yield_percent": 1.71,
         "payout_ratio": 1.0,
         "status": "active",
         "source": "chain"
       },
       "30d": {
-        "revenue_usd": 373682081.3,
-        "shareholder_returns_usd": 373682081.3,
-        "destroy_usd": 271788400.89,
-        "yield_usd": 101893680.41,
-        "shareholder_yield_percent": 6.2712,
-        "buyback_yield_percent": 4.5612,
+        "revenue_usd": 372622917.42,
+        "shareholder_returns_usd": 372622917.42,
+        "destroy_usd": 271019314.01,
+        "yield_usd": 101603603.41,
+        "shareholder_yield_percent": 6.2713,
+        "buyback_yield_percent": 4.5613,
         "dividend_yield_percent": 1.71,
         "payout_ratio": 1.0,
         "status": "active",
         "source": "chain"
       },
       "90d": {
-        "revenue_usd": 1123320432.39,
-        "shareholder_returns_usd": 1123320432.39,
-        "destroy_usd": 817639391.17,
-        "yield_usd": 305681041.22,
-        "shareholder_yield_percent": 6.2839,
-        "buyback_yield_percent": 4.5739,
+        "revenue_usd": 1120084663.54,
+        "shareholder_returns_usd": 1120084663.54,
+        "destroy_usd": 815273853.31,
+        "yield_usd": 304810810.23,
+        "shareholder_yield_percent": 6.2837,
+        "buyback_yield_percent": 4.5737,
         "dividend_yield_percent": 1.71,
         "payout_ratio": 1.0,
         "status": "active",
         "source": "chain"
       },
       "365d": {
-        "revenue_usd": 4558118224.53,
-        "shareholder_returns_usd": 4558118224.53,
-        "destroy_usd": 3318411779.6,
-        "yield_usd": 1239706444.93,
+        "revenue_usd": 4545171165.47,
+        "shareholder_returns_usd": 4545171165.47,
+        "destroy_usd": 3308993990.67,
+        "yield_usd": 1236177174.8,
         "shareholder_yield_percent": 6.2873,
         "buyback_yield_percent": 4.5773,
         "dividend_yield_percent": 1.71,
@@ -139,14 +139,14 @@
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 72497452920,
+    "market_cap_usd": 72291062854,
     "tvl_usd": 5387604237.313377,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
-    "pe": 15.9051,
-    "ps": 15.9051,
+    "pe": 15.905,
+    "ps": 15.905,
     "pb": null,
     "ev_revenue": null,
     "payout_ratio": 1.0
@@ -154,6 +154,6 @@
   "verification": {
     "method": "Auto-Burn 近4季 5998220.315 BNB + BEP-95 日序列 585 天（剔除季度大额销毁）+ asBNB APY 1.71%",
     "status": "verified",
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-11-30"
   }
 }
