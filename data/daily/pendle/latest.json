@@ -1,26 +1,26 @@
 {
   "protocol": "pendle",
-  "updated_at": "2026-11-29T22:39:11.000Z",
+  "updated_at": "2026-11-30T22:46:57.000Z",
   "data_sources": {
     "defillama": "pendle",
     "coingecko": "pendle",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-11-30",
-    "price_usd": 1.15,
-    "market_cap_usd": 200597427,
-    "daily_fees_usd": 5965,
-    "total30d_fees_usd": 557245,
-    "total1y_fees_usd": 11211892
+    "date": "2026-12-01",
+    "price_usd": 1.19,
+    "market_cap_usd": 206547584,
+    "daily_fees_usd": 6342,
+    "total30d_fees_usd": 547567,
+    "total1y_fees_usd": 11182231
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 908300,
     "trailing_365d_shareholder_returns_usd": 28613969,
     "annualized_returns_usd": 10899600,
-    "current_market_cap_usd": 200597427,
+    "current_market_cap_usd": 206547584,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-11-29T22:39:11.000Z"
+    "calculated_at": "2026-11-30T22:46:57.000Z"
   }
 }
