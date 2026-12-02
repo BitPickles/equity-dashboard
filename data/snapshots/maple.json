@@ -1,6 +1,6 @@
 {
   "protocol": "maple",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "income_statement": {
     "revenue": {
       "entity_type": "app",
@@ -20,13 +20,13 @@
       },
       "by_period": {
         "7d": {
-          "total_usd": 291739.0
+          "total_usd": 259412.0
         },
         "30d": {
-          "total_usd": 1339932.0
+          "total_usd": 1365038.0
         },
         "90d": {
-          "total_usd": 4353390.0
+          "total_usd": 4353576.0
         },
         "365d": {
           "total_usd": 15480000
@@ -62,50 +62,50 @@
         "mechanism": "MIP-021 阶梯回购（SSF）",
         "type": "buyback",
         "usd_365d": 1548000.0,
-        "yield_percent": 1.7417,
+        "yield_percent": 1.7469,
         "note": "月收入 $1,290,000 < $1.5M → 10% 档；MIP-021（2026-07-17 通过 99.97%）回购规则化，首次执行 2026-08；MIP-019/020 固定 25% 已于 2026-Q2 结束；SSF 国库地址未公开、burn vs reserve 比例未披露 → partial"
       }
     ],
     "summary": {
       "destroy_usd_365d": 1548000.0,
       "yield_usd_365d": null,
-      "destroy_yield_percent": 1.7417,
+      "destroy_yield_percent": 1.7469,
       "yield_yield_percent": null,
       "shareholder_returns_usd_365d": 1548000.0,
-      "shareholder_yield_percent": 1.7417
+      "shareholder_yield_percent": 1.7469
     },
     "by_period": {
       "7d": {
-        "revenue_usd": 291739.0,
-        "shareholder_returns_usd": 29173.9,
-        "destroy_usd": 29173.9,
+        "revenue_usd": 259412.0,
+        "shareholder_returns_usd": 25941.2,
+        "destroy_usd": 25941.2,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 1.7116,
-        "buyback_yield_percent": 1.7116,
+        "shareholder_yield_percent": 1.5264,
+        "buyback_yield_percent": 1.5264,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 0.1,
         "status": "active",
         "source": "defillama"
       },
       "30d": {
-        "revenue_usd": 1339932.0,
-        "shareholder_returns_usd": 133993.2,
-        "destroy_usd": 133993.2,
+        "revenue_usd": 1365038.0,
+        "shareholder_returns_usd": 136503.8,
+        "destroy_usd": 136503.8,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 1.8343,
-        "buyback_yield_percent": 1.8343,
+        "shareholder_yield_percent": 1.8742,
+        "buyback_yield_percent": 1.8742,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 0.1,
         "status": "active",
         "source": "defillama"
       },
       "90d": {
-        "revenue_usd": 4353390.0,
-        "shareholder_returns_usd": 435339.0,
-        "destroy_usd": 435339.0,
+        "revenue_usd": 4353576.0,
+        "shareholder_returns_usd": 435357.6,
+        "destroy_usd": 435357.6,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 1.9865,
-        "buyback_yield_percent": 1.9865,
+        "shareholder_yield_percent": 1.9925,
+        "buyback_yield_percent": 1.9925,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 0.1,
         "status": "active",
@@ -116,8 +116,8 @@
         "shareholder_returns_usd": 1548000.0,
         "destroy_usd": 1548000.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 1.7417,
-        "buyback_yield_percent": 1.7417,
+        "shareholder_yield_percent": 1.7469,
+        "buyback_yield_percent": 1.7469,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 0.1,
         "status": "active",
@@ -126,14 +126,14 @@
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 88876982,
+    "market_cap_usd": 88614967,
     "tvl_usd": 2109989088.5761566,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
-    "pe": 57.4141,
-    "ps": 5.7414,
+    "pe": 57.2448,
+    "ps": 5.7245,
     "pb": null,
     "ev_revenue": null,
     "payout_ratio": 0.1
@@ -141,6 +141,6 @@
   "verification": {
     "method": "月收入 $1,290,000（判定书/官方仪表盘）×12 = 年化收入 $15,480,000；MIP-021 月收入 $1,290,000 < $1.5M → 10% 档 → 回购 $1,548,000（净利 × 10%）；留存 90%",
     "status": "partial",
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-03"
   }
 }

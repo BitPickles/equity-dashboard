@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T22:54:40.421550+00:00",
+  "updated_at": "2026-12-02T22:43:56.912974+00:00",
   "total": 296,
-  "active_count": 34,
+  "active_count": 33,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4338,7 +4338,7 @@
       "source": "Snapshot",
       "protocol": "Aave",
       "title": "[ARFC] Collateral Factor Update for Coinbase Tokenized Equities on Base",
-      "status": "active",
+      "status": "closed",
       "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0xc477e52b43154d7cd9fa799e2af87d3fce389172a3da1a21126e8dd926587b66",
       "created": 1795891899,
       "end": 1796237499,

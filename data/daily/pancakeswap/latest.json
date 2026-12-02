@@ -1,26 +1,26 @@
 {
   "protocol": "pancakeswap",
-  "updated_at": "2026-12-01T22:32:18.000Z",
+  "updated_at": "2026-12-02T22:35:59.000Z",
   "data_sources": {
     "defillama": "pancakeswap",
     "coingecko": "pancakeswap-token",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-02",
-    "price_usd": 1.57,
-    "market_cap_usd": 498147786,
-    "daily_fees_usd": 284443,
-    "total30d_fees_usd": 9884188,
-    "total1y_fees_usd": 159482479
+    "date": "2026-12-03",
+    "price_usd": 1.54,
+    "market_cap_usd": 486880612,
+    "daily_fees_usd": 282130,
+    "total30d_fees_usd": 9961168,
+    "total1y_fees_usd": 159038900
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 2674450.2,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 32093402.4,
-    "current_market_cap_usd": 498147786,
+    "current_market_cap_usd": 486880612,
     "tev_yield": null,
     "return_yield_decimal": 0.063299,
-    "calculated_at": "2026-12-01T22:32:18.000Z"
+    "calculated_at": "2026-12-02T22:35:59.000Z"
   }
 }
