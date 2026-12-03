@@ -1,6 +1,6 @@
 {
   "protocol": "hype",
-  "updated_at": "2026-12-03T22:39:19.000Z",
+  "updated_at": "2026-12-03T22:52:25.000Z",
   "data_sources": {
     "defillama": "hyperliquid",
     "coingecko": "hyperliquid",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 66.59,
-    "market_cap_usd": 15822929749,
+    "price_usd": 66.04,
+    "market_cap_usd": 15693677427,
     "daily_fees_usd": 2787916,
     "total30d_fees_usd": 104159857,
     "total1y_fees_usd": 901453082
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": null,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": null,
-    "current_market_cap_usd": 15822929749,
+    "current_market_cap_usd": 15693677427,
     "tev_yield": null,
     "return_yield_decimal": null,
-    "calculated_at": "2026-12-03T22:39:19.000Z"
+    "calculated_at": "2026-12-03T22:52:25.000Z"
   }
 }

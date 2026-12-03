@@ -1,6 +1,6 @@
 {
   "protocol": "compound",
-  "updated_at": "2026-12-03T22:39:05.000Z",
+  "updated_at": "2026-12-03T22:52:15.000Z",
   "data_sources": {
     "defillama": "compound-v3",
     "coingecko": "compound-governance-token",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 17.99,
-    "market_cap_usd": 179950515,
+    "price_usd": 17.93,
+    "market_cap_usd": 179418686,
     "daily_fees_usd": 49982,
     "total30d_fees_usd": 1957495,
     "total1y_fees_usd": 24419903
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 179950515,
+    "current_market_cap_usd": 179418686,
     "tev_yield": null,
     "return_yield_decimal": 0.0,
-    "calculated_at": "2026-12-03T22:39:05.000Z"
+    "calculated_at": "2026-12-03T22:52:15.000Z"
   }
 }

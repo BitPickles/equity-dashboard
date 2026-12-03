@@ -1,6 +1,6 @@
 {
   "protocol": "lido",
-  "updated_at": "2026-12-03T22:39:30.000Z",
+  "updated_at": "2026-12-03T22:52:33.000Z",
   "data_sources": {
     "defillama": "lido",
     "coingecko": "lido-dao",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 0.229938,
-    "market_cap_usd": 189226212,
+    "price_usd": 0.228785,
+    "market_cap_usd": 188389379,
     "daily_fees_usd": 2027195,
     "total30d_fees_usd": 38873765,
     "total1y_fees_usd": 564509931
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 189226212,
+    "current_market_cap_usd": 188389379,
     "tev_yield": null,
     "return_yield_decimal": 0.0,
-    "calculated_at": "2026-12-03T22:39:30.000Z"
+    "calculated_at": "2026-12-03T22:52:33.000Z"
   }
 }

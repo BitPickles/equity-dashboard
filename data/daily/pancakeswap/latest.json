@@ -1,6 +1,6 @@
 {
   "protocol": "pancakeswap",
-  "updated_at": "2026-12-03T22:39:39.000Z",
+  "updated_at": "2026-12-03T22:52:40.000Z",
   "data_sources": {
     "defillama": "pancakeswap",
     "coingecko": "pancakeswap-token",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 1.48,
-    "market_cap_usd": 468919129,
+    "price_usd": 1.47,
+    "market_cap_usd": 466460856,
     "daily_fees_usd": 230628,
     "total30d_fees_usd": 9901196,
     "total1y_fees_usd": 158589534
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 2674450.2,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 32093402.4,
-    "current_market_cap_usd": 468919129,
+    "current_market_cap_usd": 466460856,
     "tev_yield": null,
     "return_yield_decimal": 0.063299,
-    "calculated_at": "2026-12-03T22:39:39.000Z"
+    "calculated_at": "2026-12-03T22:52:40.000Z"
   }
 }

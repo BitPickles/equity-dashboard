@@ -1,6 +1,6 @@
 {
   "protocol": "justlend",
-  "updated_at": "2026-12-03T22:39:23.000Z",
+  "updated_at": "2026-12-03T22:52:28.000Z",
   "data_sources": {
     "defillama": "justlend",
     "coingecko": "just",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 0.152386,
-    "market_cap_usd": 1221832394,
+    "price_usd": 0.151363,
+    "market_cap_usd": 1213782772,
     "daily_fees_usd": 490805,
     "total30d_fees_usd": 16612897,
     "total1y_fees_usd": 212394915
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 1221832394,
+    "current_market_cap_usd": 1213782772,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-03T22:39:23.000Z"
+    "calculated_at": "2026-12-03T22:52:28.000Z"
   }
 }

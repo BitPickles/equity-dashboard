@@ -1,6 +1,6 @@
 {
   "protocol": "dydx",
-  "updated_at": "2026-12-03T22:39:09.000Z",
+  "updated_at": "2026-12-03T22:52:18.000Z",
   "data_sources": {
     "defillama": "dydx",
     "coingecko": "dydx-chain",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 0.070974,
-    "market_cap_usd": 60050717,
+    "price_usd": 0.070755,
+    "market_cap_usd": 59863780,
     "daily_fees_usd": 1513,
     "total30d_fees_usd": 204270,
     "total1y_fees_usd": 3293193
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 392345.0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 4708140.0,
-    "current_market_cap_usd": 60050717,
+    "current_market_cap_usd": 59863780,
     "tev_yield": null,
     "return_yield_decimal": 1.732376,
-    "calculated_at": "2026-12-03T22:39:09.000Z"
+    "calculated_at": "2026-12-03T22:52:18.000Z"
   }
 }

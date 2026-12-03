@@ -62,7 +62,7 @@
         "mechanism": "Fluid Reserve Buyback（35% 收入回购）",
         "type": "buyback",
         "usd_365d": 8457837.59,
-        "yield_percent": 7.3395,
+        "yield_percent": 7.3619,
         "verified": "partial",
         "note": "2025-10 起 35% 收入 → Treasury 回购 FLUID（reserve 钱包 0x3e6F.../0x9Afb...，链上可追踪）；回购后终极用途未公开（储备/burn/分配待定）；35% 比例无链上治理投票"
       }
@@ -70,10 +70,10 @@
     "summary": {
       "destroy_usd_365d": 8457837.59,
       "yield_usd_365d": null,
-      "destroy_yield_percent": 7.3395,
+      "destroy_yield_percent": 7.3619,
       "yield_yield_percent": null,
       "shareholder_returns_usd_365d": 8457837.59,
-      "shareholder_yield_percent": 7.3395
+      "shareholder_yield_percent": 7.3619
     },
     "by_period": {
       "7d": {
@@ -81,8 +81,8 @@
         "shareholder_returns_usd": 137219.0,
         "destroy_usd": 137219.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 6.2089,
-        "buyback_yield_percent": 6.2089,
+        "shareholder_yield_percent": 6.2278,
+        "buyback_yield_percent": 6.2278,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -93,8 +93,8 @@
         "shareholder_returns_usd": 647298.75,
         "destroy_usd": 647298.75,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 6.8342,
-        "buyback_yield_percent": 6.8342,
+        "shareholder_yield_percent": 6.8549,
+        "buyback_yield_percent": 6.8549,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -105,8 +105,8 @@
         "shareholder_returns_usd": 2076679.46,
         "destroy_usd": 2076679.46,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 7.3085,
-        "buyback_yield_percent": 7.3085,
+        "shareholder_yield_percent": 7.3307,
+        "buyback_yield_percent": 7.3307,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -117,8 +117,8 @@
         "shareholder_returns_usd": 8457837.59,
         "destroy_usd": 8457837.59,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 7.3395,
-        "buyback_yield_percent": 7.3395,
+        "shareholder_yield_percent": 7.3619,
+        "buyback_yield_percent": 7.3619,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -127,14 +127,14 @@
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 115236864,
+    "market_cap_usd": 114887379,
     "tvl_usd": 858549305.8980845,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
-    "pe": 13.6249,
-    "ps": 13.6249,
+    "pe": 13.5835,
+    "ps": 13.5835,
     "pb": null,
     "ev_revenue": null,
     "payout_ratio": 1.0

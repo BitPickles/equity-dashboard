@@ -1,6 +1,6 @@
 {
   "protocol": "gmx",
-  "updated_at": "2026-12-03T22:39:17.000Z",
+  "updated_at": "2026-12-03T22:52:24.000Z",
   "data_sources": {
     "defillama": "gmx",
     "coingecko": "gmx",
@@ -9,7 +9,7 @@
   "latest_record": {
     "date": "2026-12-04",
     "price_usd": 8.34,
-    "market_cap_usd": 89655837,
+    "market_cap_usd": 89660389,
     "daily_fees_usd": 78278,
     "total30d_fees_usd": 3563065,
     "total1y_fees_usd": 50593570
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 767610.6,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 9211327.2,
-    "current_market_cap_usd": 89655837,
+    "current_market_cap_usd": 89660389,
     "tev_yield": null,
     "return_yield_decimal": 0.13826,
-    "calculated_at": "2026-12-03T22:39:17.000Z"
+    "calculated_at": "2026-12-03T22:52:24.000Z"
   }
 }

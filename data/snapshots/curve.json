@@ -24,13 +24,13 @@
       },
       "by_period": {
         "7d": {
-          "total_usd": 383428.0
+          "total_usd": 384498.0
         },
         "30d": {
-          "total_usd": 1656946.0
+          "total_usd": 1658016.0
         },
         "90d": {
-          "total_usd": 4691246.0
+          "total_usd": 4692316.0
         },
         "365d": {
           "total_usd": 15605589
@@ -66,7 +66,7 @@
         "mechanism": "veCRV 分红（FeeAllocator 90% admin fee）",
         "type": "yield",
         "usd_365d": 15605589,
-        "yield_percent": 5.9338,
+        "yield_percent": 5.9184,
         "note": "90% admin fee 兑换 crvUSD 分给 veCRV 锁仓持有人（裸 CRV 不参与）；名义 yield = 股东回报 / CRV 全市值，实际锁仓持有人更高（veCRV-only 口径）"
       }
     ],
@@ -74,42 +74,42 @@
       "destroy_usd_365d": null,
       "yield_usd_365d": 15605589,
       "destroy_yield_percent": null,
-      "yield_yield_percent": 5.9338,
+      "yield_yield_percent": 5.9184,
       "shareholder_returns_usd_365d": 15605589,
-      "shareholder_yield_percent": 5.9338
+      "shareholder_yield_percent": 5.9184
     },
     "by_period": {
       "7d": {
-        "revenue_usd": 383428.0,
-        "shareholder_returns_usd": 383428.0,
-        "destroy_usd": 383428.0,
+        "revenue_usd": 384498.0,
+        "shareholder_returns_usd": 384498.0,
+        "destroy_usd": 384498.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 7.602,
-        "buyback_yield_percent": 7.602,
+        "shareholder_yield_percent": 7.6034,
+        "buyback_yield_percent": 7.6034,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
         "source": "defillama"
       },
       "30d": {
-        "revenue_usd": 1656946.0,
-        "shareholder_returns_usd": 1656946.0,
-        "destroy_usd": 1656946.0,
+        "revenue_usd": 1658016.0,
+        "shareholder_returns_usd": 1658016.0,
+        "destroy_usd": 1658016.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 7.6653,
-        "buyback_yield_percent": 7.6653,
+        "shareholder_yield_percent": 7.6504,
+        "buyback_yield_percent": 7.6504,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
         "source": "defillama"
       },
       "90d": {
-        "revenue_usd": 4691246.0,
-        "shareholder_returns_usd": 4691246.0,
-        "destroy_usd": 4691246.0,
+        "revenue_usd": 4692316.0,
+        "shareholder_returns_usd": 4692316.0,
+        "destroy_usd": 4692316.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 7.2342,
-        "buyback_yield_percent": 7.2342,
+        "shareholder_yield_percent": 7.217,
+        "buyback_yield_percent": 7.217,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -120,8 +120,8 @@
         "shareholder_returns_usd": 15605589,
         "destroy_usd": 15605589,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 5.9338,
-        "buyback_yield_percent": 5.9338,
+        "shareholder_yield_percent": 5.9184,
+        "buyback_yield_percent": 5.9184,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -130,14 +130,14 @@
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 262996427,
+    "market_cap_usd": 263680961,
     "tvl_usd": 1808019756.5740514,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
-    "pe": 16.8527,
-    "ps": 16.8527,
+    "pe": 16.8966,
+    "ps": 16.8966,
     "pb": null,
     "ev_revenue": null,
     "payout_ratio": null

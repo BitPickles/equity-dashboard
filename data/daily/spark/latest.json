@@ -1,6 +1,6 @@
 {
   "protocol": "spark",
-  "updated_at": "2026-12-03T22:39:45.000Z",
+  "updated_at": "2026-12-03T22:52:45.000Z",
   "data_sources": {
     "defillama": "spark",
     "coingecko": "spark-2",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 0.01379286,
-    "market_cap_usd": 48360434,
+    "price_usd": 0.01378488,
+    "market_cap_usd": 48331570,
     "daily_fees_usd": 444310,
     "total30d_fees_usd": 17706500,
     "total1y_fees_usd": 170748983
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 48360434,
+    "current_market_cap_usd": 48331570,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-03T22:39:45.000Z"
+    "calculated_at": "2026-12-03T22:52:45.000Z"
   }
 }

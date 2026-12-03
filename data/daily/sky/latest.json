@@ -1,6 +1,6 @@
 {
   "protocol": "sky",
-  "updated_at": "2026-12-03T22:39:43.000Z",
+  "updated_at": "2026-12-03T22:52:43.000Z",
   "data_sources": {
     "defillama": "sky",
     "coingecko": "sky",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 0.04936192,
-    "market_cap_usd": 1148608265,
+    "price_usd": 0.04928192,
+    "market_cap_usd": 1146746709,
     "daily_fees_usd": 918021,
     "total30d_fees_usd": 27066299,
     "total1y_fees_usd": 378635703
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 8257731,
     "trailing_365d_shareholder_returns_usd": 147072404,
     "annualized_returns_usd": 99092772,
-    "current_market_cap_usd": 1148608265,
+    "current_market_cap_usd": 1146746709,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-03T22:39:43.000Z"
+    "calculated_at": "2026-12-03T22:52:43.000Z"
   }
 }

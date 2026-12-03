@@ -1,6 +1,6 @@
 {
   "protocol": "aave",
-  "updated_at": "2026-12-03T22:38:59.000Z",
+  "updated_at": "2026-12-03T22:52:09.000Z",
   "data_sources": {
     "defillama": "aave",
     "coingecko": "aave",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 94.3,
-    "market_cap_usd": 1456579734,
+    "price_usd": 93.97,
+    "market_cap_usd": 1451851174,
     "daily_fees_usd": 3064573,
     "total30d_fees_usd": 45546145,
     "total1y_fees_usd": 583248239
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 26513626,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 318163512,
-    "current_market_cap_usd": 1456579734,
+    "current_market_cap_usd": 1451851174,
     "tev_yield": null,
     "return_yield_decimal": 0.18099976781698965,
-    "calculated_at": "2026-12-03T22:38:59.000Z"
+    "calculated_at": "2026-12-03T22:52:09.000Z"
   }
 }

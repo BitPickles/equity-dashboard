@@ -1,6 +1,6 @@
 {
   "protocol": "kamino",
-  "updated_at": "2026-12-03T22:39:25.000Z",
+  "updated_at": "2026-12-03T22:52:30.000Z",
   "data_sources": {
     "defillama": "kamino",
     "coingecko": "kamino",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 0.02223647,
-    "market_cap_usd": 136419199,
+    "price_usd": 0.02218007,
+    "market_cap_usd": 136120377,
     "daily_fees_usd": 137214,
     "total30d_fees_usd": 4007498,
     "total1y_fees_usd": 59606085
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 136419199,
+    "current_market_cap_usd": 136120377,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-03T22:39:25.000Z"
+    "calculated_at": "2026-12-03T22:52:30.000Z"
   }
 }

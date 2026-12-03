@@ -1,6 +1,6 @@
 {
   "protocol": "jito",
-  "updated_at": "2026-12-03T22:39:21.000Z",
+  "updated_at": "2026-12-03T22:52:27.000Z",
   "data_sources": {
     "defillama": "jito",
     "coingecko": "jito-governance-token",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 0.22092,
-    "market_cap_usd": 121664971,
+    "price_usd": 0.219609,
+    "market_cap_usd": 120966645,
     "daily_fees_usd": 205627,
     "total30d_fees_usd": 6728740,
     "total1y_fees_usd": 122387688
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 121664971,
+    "current_market_cap_usd": 120966645,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-03T22:39:21.000Z"
+    "calculated_at": "2026-12-03T22:52:27.000Z"
   }
 }

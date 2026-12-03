@@ -1,6 +1,6 @@
 {
   "protocol": "bnb",
-  "updated_at": "2026-12-03T22:39:04.000Z",
+  "updated_at": "2026-12-03T22:52:14.000Z",
   "data_sources": {
     "defillama": "无（平台币/静态，专属脚本维护）",
     "coingecko": "binancecoin",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 526.41,
-    "market_cap_usd": 69257129493,
+    "price_usd": 525.17,
+    "market_cap_usd": 69064745632,
     "daily_fees_usd": null,
     "total30d_fees_usd": null,
     "total1y_fees_usd": null
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": null,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": null,
-    "current_market_cap_usd": 69257129493,
+    "current_market_cap_usd": 69064745632,
     "tev_yield": null,
     "return_yield_decimal": null,
-    "calculated_at": "2026-12-03T22:39:04.000Z"
+    "calculated_at": "2026-12-03T22:52:14.000Z"
   }
 }

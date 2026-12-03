@@ -1,6 +1,6 @@
 {
   "protocol": "fluid",
-  "updated_at": "2026-12-03T22:39:15.000Z",
+  "updated_at": "2026-12-03T22:52:22.000Z",
   "data_sources": {
     "defillama": "fluid",
     "coingecko": "instadapp",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 1.38,
-    "market_cap_usd": 115121451,
+    "price_usd": 1.37,
+    "market_cap_usd": 114802055,
     "daily_fees_usd": 171562,
     "total30d_fees_usd": 3805155,
     "total1y_fees_usd": 51015664
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": null,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": null,
-    "current_market_cap_usd": 115121451,
+    "current_market_cap_usd": 114802055,
     "tev_yield": null,
     "return_yield_decimal": null,
-    "calculated_at": "2026-12-03T22:39:15.000Z"
+    "calculated_at": "2026-12-03T22:52:22.000Z"
   }
 }

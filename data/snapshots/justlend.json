@@ -20,13 +20,13 @@
       },
       "by_period": {
         "7d": {
-          "total_usd": 644615.0
+          "total_usd": 644513.0
         },
         "30d": {
-          "total_usd": 3212017.0
+          "total_usd": 3211915.0
         },
         "90d": {
-          "total_usd": 8791237.0
+          "total_usd": 8791135.0
         },
         "365d": {
           "total_usd": 500000
@@ -76,7 +76,7 @@
     },
     "by_period": {
       "7d": {
-        "revenue_usd": 644615.0,
+        "revenue_usd": 644513.0,
         "shareholder_returns_usd": 0.0,
         "destroy_usd": 0.0,
         "yield_usd": 0.0,
@@ -88,7 +88,7 @@
         "source": "official"
       },
       "30d": {
-        "revenue_usd": 3212017.0,
+        "revenue_usd": 3211915.0,
         "shareholder_returns_usd": 0.0,
         "destroy_usd": 0.0,
         "yield_usd": 0.0,
@@ -100,7 +100,7 @@
         "source": "official"
       },
       "90d": {
-        "revenue_usd": 8791237.0,
+        "revenue_usd": 8791135.0,
         "shareholder_returns_usd": 0.0,
         "destroy_usd": 0.0,
         "yield_usd": 0.0,
@@ -126,14 +126,14 @@
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 1221080589,
+    "market_cap_usd": 1214621134,
     "tvl_usd": 3292346561.2761326,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
     "pe": null,
-    "ps": 2442.1612,
+    "ps": 2429.2423,
     "pb": null,
     "ev_revenue": null,
     "payout_ratio": null

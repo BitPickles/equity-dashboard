@@ -1,6 +1,6 @@
 {
   "protocol": "pendle",
-  "updated_at": "2026-12-03T22:39:41.000Z",
+  "updated_at": "2026-12-03T22:52:42.000Z",
   "data_sources": {
     "defillama": "pendle",
     "coingecko": "pendle",
@@ -8,8 +8,8 @@
   },
   "latest_record": {
     "date": "2026-12-04",
-    "price_usd": 1.18,
-    "market_cap_usd": 204714761,
+    "price_usd": 1.17,
+    "market_cap_usd": 204092959,
     "daily_fees_usd": 7788,
     "total30d_fees_usd": 542876,
     "total1y_fees_usd": 11139583
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": 908300,
     "trailing_365d_shareholder_returns_usd": 28613969,
     "annualized_returns_usd": 10899600,
-    "current_market_cap_usd": 204714761,
+    "current_market_cap_usd": 204092959,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-03T22:39:41.000Z"
+    "calculated_at": "2026-12-03T22:52:42.000Z"
   }
 }
