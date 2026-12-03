@@ -42,12 +42,12 @@
     "payout_ratio": 0
   },
   "market_data": {
-    "price_usd": 86.92,
+    "price_usd": 83.79,
     "circulating_supply": 21000000.0,
-    "circulating_market_cap": 1825194917,
+    "circulating_market_cap": 1759861862,
     "snapshot_date": "2026-02-05",
     "data_source": "CoinGecko / Etherscan",
-    "price_updated_at": "2026-12-02T22:32:39.101523+00:00"
+    "price_updated_at": "2026-12-03T22:36:17.948468+00:00"
   },
   "calculated_returns": {
     "shareholder_yield_percent": null,
@@ -110,7 +110,7 @@
     "OKB 30% 回购销毁比例是否为最新政策？",
     "是否需要整理历史季度销毁数据？"
   ],
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "return_data": {
     "has_returns": false,
     "shareholder_yield_percent": 0,
