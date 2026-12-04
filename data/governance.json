@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T22:47:38.874553+00:00",
-  "total": 296,
-  "active_count": 27,
+  "updated_at": "2026-12-04T22:40:25.001116+00:00",
+  "total": 297,
+  "active_count": 28,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4436,6 +4436,21 @@
       "tev_keywords": [],
       "summary_en": "[Ethereum] Spark Savings - Increase LayerZero Rate Limit for USDT Sent from the Ethereum spUSDT DPAU to X Layer",
       "summary_zh": "[Ethereum] Spark Savings - Increase LayerZero Rate Limit for USDT Sent from the Ethereum spUSDT DPAU to X Layer",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Aave",
+      "title": "[ARFC] Aave Codebase Licence Records Alignment",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0x6e0ca188b97294860f27ab9cc39b803d7d9d08287a4933380a8f7793d8fe716f",
+      "created": 1796384152,
+      "end": 1796729752,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "[ARFC] Aave Codebase Licence Records Alignment",
+      "summary_zh": "[ARFC] Aave Codebase Licence Records Alignment",
       "analysis_zh": "",
       "translation": "source"
     }

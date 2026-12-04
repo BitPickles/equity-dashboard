@@ -1,26 +1,26 @@
 {
   "protocol": "maple",
-  "updated_at": "2026-12-03T22:52:35.000Z",
+  "updated_at": "2026-12-04T22:32:24.000Z",
   "data_sources": {
     "defillama": "maple",
     "coingecko": "syrup",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-04",
-    "price_usd": 0.075045,
-    "market_cap_usd": 87632111,
-    "daily_fees_usd": 547700,
-    "total30d_fees_usd": 9189126,
-    "total1y_fees_usd": 111118544
+    "date": "2026-12-05",
+    "price_usd": 0.062117,
+    "market_cap_usd": 72442580,
+    "daily_fees_usd": 6853,
+    "total30d_fees_usd": 9195979,
+    "total1y_fees_usd": 111005275
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 343878,
     "trailing_365d_shareholder_returns_usd": 1139925,
     "annualized_returns_usd": 4126536,
-    "current_market_cap_usd": 87632111,
+    "current_market_cap_usd": 72442580,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-03T22:52:35.000Z"
+    "calculated_at": "2026-12-04T22:32:24.000Z"
   }
 }
