@@ -1,26 +1,26 @@
 {
   "protocol": "morpho",
-  "updated_at": "2026-12-07T22:38:37.000Z",
+  "updated_at": "2026-12-09T22:30:58.000Z",
   "data_sources": {
     "defillama": "morpho",
     "coingecko": "morpho",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-08",
-    "price_usd": 1.29,
-    "market_cap_usd": 911389181,
-    "daily_fees_usd": 484316,
-    "total30d_fees_usd": 54286601,
-    "total1y_fees_usd": 241977097
+    "date": "2026-12-10",
+    "price_usd": 1.28,
+    "market_cap_usd": 901028804,
+    "daily_fees_usd": 497799,
+    "total30d_fees_usd": 52372880,
+    "total1y_fees_usd": 242204256
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 911389181,
+    "current_market_cap_usd": 901028804,
     "tev_yield": null,
     "return_yield_decimal": 0.0,
-    "calculated_at": "2026-12-07T22:38:37.000Z"
+    "calculated_at": "2026-12-09T22:30:58.000Z"
   }
 }
