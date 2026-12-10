@@ -1,26 +1,26 @@
 {
   "protocol": "compound",
-  "updated_at": "2026-12-09T22:30:19.000Z",
+  "updated_at": "2026-12-10T22:31:30.000Z",
   "data_sources": {
     "defillama": "compound-v3",
     "coingecko": "compound-governance-token",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-10",
-    "price_usd": 11.08,
-    "market_cap_usd": 110767021,
-    "daily_fees_usd": 34292,
-    "total30d_fees_usd": 1747403,
-    "total1y_fees_usd": 24193980
+    "date": "2026-12-11",
+    "price_usd": 10.84,
+    "market_cap_usd": 108445921,
+    "daily_fees_usd": 34294,
+    "total30d_fees_usd": 1707405,
+    "total1y_fees_usd": 24143299
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 110767021,
+    "current_market_cap_usd": 108445921,
     "tev_yield": null,
     "return_yield_decimal": 0.0,
-    "calculated_at": "2026-12-09T22:30:19.000Z"
+    "calculated_at": "2026-12-10T22:31:30.000Z"
   }
 }
