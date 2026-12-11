@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "current": {
-    "date": "2026-12-03",
-    "value": 1.0136,
-    "status": "合理区",
-    "status_en": "Fair Value"
+    "date": "2026-12-04",
+    "value": 0.874,
+    "status": "低估区",
+    "status_en": "Undervalued"
   },
   "history": [
     {
@@ -18886,6 +18886,10 @@
     {
       "date": "2026-12-03",
       "mvrv": 1.0136
+    },
+    {
+      "date": "2026-12-04",
+      "mvrv": 0.874
     }
   ]
 }

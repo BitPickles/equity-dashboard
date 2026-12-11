@@ -40,7 +40,7 @@
     }
   ],
   "notes": "【收入确认】Morpho 当前无协议收入（fee switch OFF）。年化总借贷费用约 $180M，但 100% 归 LP，协议不抽成。DAO 可通过治理投票激活收费机制，但目前未启用。若启用收费（如10%），潜在年化协议收入约 $18M。",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "return_data": {
     "has_returns": false,
     "shareholder_yield_percent": 0,
@@ -65,9 +65,9 @@
     "tvl": 6856802869.885637,
     "tvl_updated": "2026-03-27T01:01:08.441Z",
     "price_usd": 1.28,
-    "circulating_market_cap": 905329748,
-    "circulating_supply": 706764624.2036905,
-    "price_updated_at": "2026-12-10T22:28:34.623342+00:00"
+    "circulating_market_cap": 907203235,
+    "circulating_supply": 707306011.1034083,
+    "price_updated_at": "2026-12-11T22:29:21.963514+00:00"
   },
   "return_status": "none",
   "confidence_reason": {

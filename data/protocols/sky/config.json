@@ -56,7 +56,7 @@
     }
   ],
   "notes": "Sky（原 MakerDAO）协议盈余经 Surplus Buffer / Splitter 分配：SBE 从市场买 SKY（2024-09 起为「买币交国库」，可再分配、非销毁）+ 付给 SKY stakers 的 USDS 奖励。股东回报口径 = DefiLlama dailyHoldersRevenue（混合代理）。",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "return_data": {
     "has_returns": true,
     "shareholder_yield_percent": 2.8682,
@@ -92,10 +92,10 @@
   "market_data": {
     "tvl": 6773732996.1381645,
     "tvl_updated": "2026-03-27T01:01:13.420Z",
-    "price_usd": 0.04139276,
-    "circulating_market_cap": 962649450,
-    "circulating_supply": 23256469905.128593,
-    "price_updated_at": "2026-12-10T22:28:34.623342+00:00"
+    "price_usd": 0.0404567,
+    "circulating_market_cap": 940751055,
+    "circulating_supply": 23253283025.66055,
+    "price_updated_at": "2026-12-11T22:29:21.963514+00:00"
   },
   "return_status": "active",
   "confidence_reason": {

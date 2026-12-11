@@ -46,13 +46,13 @@
     "primary_value_accrual": "待确认 - Gas 消耗 + 潜在的质押奖励"
   },
   "market_data": {
-    "price_usd": 0.243672,
+    "price_usd": 0.235849,
     "circulating_supply": 3312003382.53684,
-    "circulating_market_cap": 807041428,
+    "circulating_market_cap": 781132674,
     "total_supply": 6219316794,
     "snapshot_date": "2026-02-05",
     "data_source": "CoinGecko / Etherscan",
-    "price_updated_at": "2026-12-10T22:28:34.623342+00:00"
+    "price_updated_at": "2026-12-11T22:29:21.963514+00:00"
   },
   "calculated_returns": {
     "shareholder_yield_percent": null,
@@ -114,7 +114,7 @@
     "Bybit 收入与 MNT 的具体关联？",
     "MNT 是否有明确的回购/销毁/分红机制？"
   ],
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "return_data": {
     "has_returns": false,
     "shareholder_yield_percent": 0,
