@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T22:40:40.316339+00:00",
+  "updated_at": "2026-12-12T22:45:46.088531+00:00",
   "total": 316,
-  "active_count": 34,
+  "active_count": 33,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4638,7 +4638,7 @@
       "source": "Snapshot",
       "protocol": "Compound",
       "title": "Compound × Immunefi Year 3 Renewal",
-      "status": "active",
+      "status": "closed",
       "link": "https://snapshot.box/#/s:comp-vote.eth/proposal/0x9b60b1d09181c65f474a42e4b88cbdab40f6bfb874dde511da73da5db182f9d3",
       "created": 1796769527,
       "end": 1797030000,
