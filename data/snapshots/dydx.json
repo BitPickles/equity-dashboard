@@ -1,12 +1,12 @@
 {
   "protocol": "dydx",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "income_statement": {
     "revenue": {
       "entity_type": "app",
       "revenue_included": {
-        "net_fees_usd_365d": 3220479.0,
-        "total_usd_365d": 3220479.0
+        "net_fees_usd_365d": 3204383.0,
+        "total_usd_365d": 3204383.0
       },
       "revenue_excluded": {
         "affiliate_rebate": {
@@ -23,22 +23,22 @@
       },
       "by_period": {
         "7d": {
-          "total_usd": 62571.0
+          "total_usd": 58688.0
         },
         "30d": {
-          "total_usd": 218280.0
+          "total_usd": 209492.0
         },
         "90d": {
-          "total_usd": 739526.0
+          "total_usd": 739598.0
         },
         "365d": {
-          "total_usd": 3220479.0
+          "total_usd": 3204383.0
         }
       }
     },
     "gross_profit": {
       "lp_share_cost_usd_365d": null,
-      "gross_profit_usd_365d": 3220479.0,
+      "gross_profit_usd_365d": 3204383.0,
       "calculation_note": "永续应用无 LP 分润成本 → 毛利 = 收入；affiliate 30-50% 分成 / Surge 50% rebate 等前置补贴归交易者（含 affiliate/rebate 前、外部不可精确复算）"
     },
     "token_emission_cost": {
@@ -49,7 +49,7 @@
       "calculation_note": "DYDX 无挖矿增发成本模型（判定书未按增发成本处理，仅通胀解锁，不作成本扣除）"
     },
     "net_income": {
-      "net_income_usd_365d": 3220479.0,
+      "net_income_usd_365d": 3204383.0,
       "operating_cost_usd_365d": null,
       "calculation_note": "净利 = 收入（净协议费毛口径）；真实净协议费含 affiliate/rebate 前不可精确复算，实际低于此值"
     },
@@ -64,93 +64,93 @@
       {
         "mechanism": "净协议费回购（提案 #313，75%）",
         "type": "buyback",
-        "usd_365d": 516708.01,
+        "usd_365d": 517407.45,
         "yield_percent": 1.1364,
         "note": "回购(质押非销毁)：市价买入 DYDX 后质押于 Treasury 专用账户（dydx1zc0jd76...），非销毁勿计销毁；链上无公开 tracker，按判定书 P/F~88x 反推（外部不可精确复算）"
       },
       {
         "mechanism": "质押分红（USDC，Cosmos x/distribution）",
         "type": "yield",
-        "usd_365d": 103341.6,
+        "usd_365d": 103481.49,
         "yield_percent": 0.2273,
         "note": "提案 #313 15% 净协议费以 USDC 分给 staker；DYDX 通胀 staking 奖励 ~0.01% APY 极低"
       }
     ],
     "summary": {
-      "destroy_usd_365d": 516708.01,
-      "yield_usd_365d": 103341.6,
+      "destroy_usd_365d": 517407.45,
+      "yield_usd_365d": 103481.49,
       "destroy_yield_percent": 1.1364,
       "yield_yield_percent": 0.2273,
-      "shareholder_returns_usd_365d": 620049.61,
+      "shareholder_returns_usd_365d": 620888.94,
       "shareholder_yield_percent": 1.3636
     },
     "by_period": {
       "7d": {
-        "revenue_usd": 62571.0,
-        "shareholder_returns_usd": 12047.0,
-        "destroy_usd": 10038.77,
-        "yield_usd": 2008.23,
-        "shareholder_yield_percent": 1.3815,
-        "buyback_yield_percent": 1.1512,
-        "dividend_yield_percent": 0.2303,
-        "payout_ratio": 0.1925,
+        "revenue_usd": 58688.0,
+        "shareholder_returns_usd": 11371.53,
+        "destroy_usd": 9475.9,
+        "yield_usd": 1895.63,
+        "shareholder_yield_percent": 1.3023,
+        "buyback_yield_percent": 1.0852,
+        "dividend_yield_percent": 0.2171,
+        "payout_ratio": 0.1938,
         "status": "active",
         "source": "defillama"
       },
       "30d": {
-        "revenue_usd": 218280.0,
-        "shareholder_returns_usd": 42026.18,
-        "destroy_usd": 35020.42,
-        "yield_usd": 7005.76,
-        "shareholder_yield_percent": 1.1245,
-        "buyback_yield_percent": 0.9371,
-        "dividend_yield_percent": 0.1875,
-        "payout_ratio": 0.1925,
+        "revenue_usd": 209492.0,
+        "shareholder_returns_usd": 40591.67,
+        "destroy_usd": 33825.04,
+        "yield_usd": 6766.63,
+        "shareholder_yield_percent": 1.0847,
+        "buyback_yield_percent": 0.9038,
+        "dividend_yield_percent": 0.1808,
+        "payout_ratio": 0.1938,
         "status": "active",
         "source": "defillama"
       },
       "90d": {
-        "revenue_usd": 739526.0,
-        "shareholder_returns_usd": 142383.42,
-        "destroy_usd": 118648.1,
-        "yield_usd": 23735.32,
-        "shareholder_yield_percent": 1.2699,
-        "buyback_yield_percent": 1.0582,
-        "dividend_yield_percent": 0.2117,
-        "payout_ratio": 0.1925,
+        "revenue_usd": 739598.0,
+        "shareholder_returns_usd": 143306.28,
+        "destroy_usd": 119417.12,
+        "yield_usd": 23889.16,
+        "shareholder_yield_percent": 1.2764,
+        "buyback_yield_percent": 1.0637,
+        "dividend_yield_percent": 0.2128,
+        "payout_ratio": 0.1938,
         "status": "active",
         "source": "defillama"
       },
       "365d": {
-        "revenue_usd": 3220479.0,
-        "shareholder_returns_usd": 620049.61,
-        "destroy_usd": 516687.34,
-        "yield_usd": 103362.27,
+        "revenue_usd": 3204383.0,
+        "shareholder_returns_usd": 620888.94,
+        "destroy_usd": 517386.75,
+        "yield_usd": 103502.19,
         "shareholder_yield_percent": 1.3636,
         "buyback_yield_percent": 1.1363,
         "dividend_yield_percent": 0.2273,
-        "payout_ratio": 0.1925,
+        "payout_ratio": 0.1938,
         "status": "active",
         "source": "defillama"
       }
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 45470305,
+    "market_cap_usd": 45531856,
     "tvl_usd": 158666696.85028014,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
     "pe": 73.3333,
-    "ps": 14.1191,
+    "ps": 14.2092,
     "pb": null,
     "ev_revenue": null,
-    "payout_ratio": 0.1925
+    "payout_ratio": 0.1938
   },
   "verification": {
-    "method": "DefiLlama dailyRevenue 365d=3220479.0 · 回购额按判定书 P/F~88x 反推（mcap/88）· 提案 #313 比例（75% 回购/15% 质押）",
+    "method": "DefiLlama dailyRevenue 365d=3204383.0 · 回购额按判定书 P/F~88x 反推（mcap/88）· 提案 #313 比例（75% 回购/15% 质押）",
     "status": "partial",
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-14"
   }
 }
