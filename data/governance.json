@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T22:45:46.088531+00:00",
-  "total": 316,
-  "active_count": 33,
+  "updated_at": "2026-12-14T22:40:32.374739+00:00",
+  "total": 318,
+  "active_count": 35,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4736,6 +4736,36 @@
       "tev_keywords": [],
       "summary_en": "Align Lido Alliance BORG Bylaws with Other Lido Foundations",
       "summary_zh": "Align Lido Alliance BORG Bylaws with Other Lido Foundations",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Lido",
+      "title": "GOOSE-4: Lido DAO Goals for 2027",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x000e4db1b664d86e6e09aa5fc728e7bece3c416873f3567a60179bf430ec2529",
+      "created": 1797264489,
+      "end": 1797869340,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "GOOSE-4: Lido DAO Goals for 2027",
+      "summary_zh": "GOOSE-4: Lido DAO Goals for 2027",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Lido",
+      "title": "2027 Ecosystem Grant Request (EGG): Executing GOOSE-4",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x6b5edfbf6fc7ce76d202a755fa67ffda951ac9079d73a36fb4df89ac5c76c86d",
+      "created": 1797264399,
+      "end": 1797869220,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "2027 Ecosystem Grant Request (EGG): Executing GOOSE-4",
+      "summary_zh": "2027 Ecosystem Grant Request (EGG): Executing GOOSE-4",
       "analysis_zh": "",
       "translation": "source"
     }
