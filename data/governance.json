@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T22:40:32.374739+00:00",
-  "total": 318,
+  "updated_at": "2026-12-15T22:39:29.274145+00:00",
+  "total": 319,
   "active_count": 35,
   "passed_count": 197,
   "tev_related": 56,
@@ -4653,7 +4653,7 @@
       "source": "Snapshot",
       "protocol": "Aave",
       "title": "[ARFC] Certora <> Aave Security Partnership 2026–2027",
-      "status": "active",
+      "status": "closed",
       "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0x52744b5b9d1f4a9cc9a95830244251e7f0f373928d38844d9ed03035eb5bcd02",
       "created": 1797024018,
       "end": 1797369618,
@@ -4766,6 +4766,21 @@
       "tev_keywords": [],
       "summary_en": "2027 Ecosystem Grant Request (EGG): Executing GOOSE-4",
       "summary_zh": "2027 Ecosystem Grant Request (EGG): Executing GOOSE-4",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Aave",
+      "title": "[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0xe928120e03d540efa13cad5a04a0c0f70bc7b89f35238d3af3260c382ff7235e",
+      "created": 1797363941,
+      "end": 1797709541,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub",
+      "summary_zh": "[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub",
       "analysis_zh": "",
       "translation": "source"
     }

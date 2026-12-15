@@ -1,26 +1,26 @@
 {
   "protocol": "ethena",
-  "updated_at": "2026-12-14T22:32:04.000Z",
+  "updated_at": "2026-12-15T22:31:00.000Z",
   "data_sources": {
     "defillama": "ethena",
     "coingecko": "ethena",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-15",
-    "price_usd": 0.099429,
-    "market_cap_usd": 1351607506,
-    "daily_fees_usd": 18439,
-    "total30d_fees_usd": 19117802,
-    "total1y_fees_usd": 226036462
+    "date": "2026-12-16",
+    "price_usd": 0.09851,
+    "market_cap_usd": 1339125601,
+    "daily_fees_usd": 17078,
+    "total30d_fees_usd": 19133556,
+    "total1y_fees_usd": 226047890
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 1351607506,
+    "current_market_cap_usd": 1339125601,
     "tev_yield": null,
     "return_yield_decimal": 0.0,
-    "calculated_at": "2026-12-14T22:32:04.000Z"
+    "calculated_at": "2026-12-15T22:31:00.000Z"
   }
 }
