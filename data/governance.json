@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T22:39:29.274145+00:00",
-  "total": 319,
-  "active_count": 35,
+  "updated_at": "2026-12-17T22:39:53.032874+00:00",
+  "total": 320,
+  "active_count": 36,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4781,6 +4781,21 @@
       "tev_keywords": [],
       "summary_en": "[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub",
       "summary_zh": "[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Compound",
+      "title": "Compound V3 Upgrades: Service Patch 2 and Partial Liquidations",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:comp-vote.eth/proposal/0xbb69e646ab547f785b4c0f339750881f355dcdfb993aed18bb5c53e012702f56",
+      "created": 1797526627,
+      "end": 1797786000,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "Compound V3 Upgrades: Service Patch 2 and Partial Liquidations",
+      "summary_zh": "Compound V3 Upgrades: Service Patch 2 and Partial Liquidations",
       "analysis_zh": "",
       "translation": "source"
     }
