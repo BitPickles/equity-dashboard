@@ -42,12 +42,12 @@
   },
   "market_data": {
     "price_usd": 1.21,
-    "circulating_market_cap": 847944066,
+    "circulating_market_cap": 848038282,
     "total_supply": 2000000000,
     "snapshot_date": "2026-02-05",
     "data_source": "CoinGecko",
     "circulating_supply": 699992029.648104,
-    "price_updated_at": "2026-12-17T22:28:27.723840+00:00"
+    "price_updated_at": "2026-12-18T22:34:22.719886+00:00"
   },
   "calculated_returns": {
     "shareholder_yield_percent": null,
@@ -100,7 +100,7 @@
     "BGB 销毁比例是多少？",
     "是否有其他 TEV 机制（如 Launchpad 参与权）？"
   ],
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "return_data": {
     "has_returns": false,
     "shareholder_yield_percent": 0,

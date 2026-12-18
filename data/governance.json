@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T22:39:53.032874+00:00",
-  "total": 320,
-  "active_count": 36,
+  "updated_at": "2026-12-18T22:45:45.934289+00:00",
+  "total": 322,
+  "active_count": 38,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4796,6 +4796,36 @@
       "tev_keywords": [],
       "summary_en": "Compound V3 Upgrades: Service Patch 2 and Partial Liquidations",
       "summary_zh": "Compound V3 Upgrades: Service Patch 2 and Partial Liquidations",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Aave",
+      "title": "[ARFC] Deploy remoteGSM for GHO on X Layer",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0x97fbbf6a43492e890cdd1ae0d40c9397bb46c5bf00a2a7f12613681410e7cd04",
+      "created": 1797618968,
+      "end": 1797964568,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "[ARFC] Deploy remoteGSM for GHO on X Layer",
+      "summary_zh": "[ARFC] Deploy remoteGSM for GHO on X Layer",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Compound",
+      "title": "The Release of the First Growth and Incentives Tranche",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:comp-vote.eth/proposal/0xbd4b3fa7b0a8dc2428976ed3ce9a3d7450d50f02ca2a67fb89408a50c05f7639",
+      "created": 1797560475,
+      "end": 1797819593,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "The Release of the First Growth and Incentives Tranche",
+      "summary_zh": "The Release of the First Growth and Incentives Tranche",
       "analysis_zh": "",
       "translation": "source"
     }

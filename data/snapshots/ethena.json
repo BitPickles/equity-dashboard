@@ -1,16 +1,16 @@
 {
   "protocol": "ethena",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "income_statement": {
     "revenue": {
       "entity_type": "app",
       "revenue_included": {
-        "protocol_fees_usd_365d": 226089112,
-        "total_usd_365d": 226089112
+        "protocol_fees_usd_365d": 230428833,
+        "total_usd_365d": 230428833
       },
       "revenue_excluded": {
         "susde_yield": {
-          "note": "sUSDe yield ~3.5-4% APY（$221,967,869/365d）全归 sUSDe 持有人，不计入 ENA 股东回报"
+          "note": "sUSDe yield ~3.5-4% APY（$226,316,737/365d）全归 sUSDe 持有人，不计入 ENA 股东回报"
         },
         "dat_buyback": {
           "note": "DAT 回购（~$890M）确认为金库/储备出资的资本运作，不计入持续股东回报"
@@ -40,9 +40,9 @@
       }
     },
     "gross_profit": {
-      "lp_share_cost_usd_365d": 221967868.94,
-      "gross_profit_usd_365d": 4121243.06,
-      "calculation_note": "总费用 $226,089,112 − 分给 sUSDe 持有人 $221,967,869 = 协议留存 $4,121,243（sUSDe yield ~3.5-4% APY 全归 sUSDe 持有人，不计入 ENA 股东回报）"
+      "lp_share_cost_usd_365d": 226316737.17,
+      "gross_profit_usd_365d": 4112095.83,
+      "calculation_note": "总费用 $230,428,833 − 分给 sUSDe 持有人 $226,316,737 = 协议留存 $4,112,096（sUSDe yield ~3.5-4% APY 全归 sUSDe 持有人，不计入 ENA 股东回报）"
     },
     "token_emission_cost": {
       "usd_365d": null,
@@ -53,12 +53,12 @@
     },
     "net_income": {
       "net_income_usd_365d": 600000,
-      "operating_cost_usd_365d": 3521243.06,
-      "calculation_note": "判定书：近 12 月收入 $226,089,112 但净利仅 $600,000（绝大部分费用分配给 sUSDe + 储备/运营成本；费用开关激活前 ENA 股东回报 = 0）"
+      "operating_cost_usd_365d": 3512095.83,
+      "calculation_note": "判定书：近 12 月收入 $230,428,833 但净利仅 $600,000（绝大部分费用分配给 sUSDe + 储备/运营成本；费用开关激活前 ENA 股东回报 = 0）"
     },
     "margins": {
-      "gross_margin_percent": 1.8228,
-      "net_margin_percent": 0.2654,
+      "gross_margin_percent": 1.7845,
+      "net_margin_percent": 0.2604,
       "note": "费用开关生效前：绝大部分费用分配给 sUSDe 持有人 → 协议毛利率极低（~2.7%）、净利率 ~0.2%；股东回报 = 0"
     }
   },
@@ -132,21 +132,21 @@
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 1602423431,
+    "market_cap_usd": 1611322909,
     "tvl_usd": 6677560266.30153,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
     "pe": null,
-    "ps": 7.0876,
+    "ps": 6.9927,
     "pb": null,
     "ev_revenue": null,
     "payout_ratio": null
   },
   "verification": {
-    "method": "近 12 月费用 $226,089,112（判定书 ~$310M），协议留存 $4,121,243（DefiLlama dailyRevenue 365d），净利 $600,000（判定书）；费用开关生效前 ENA 股东回报 = 0（2026Q3 观察点）",
+    "method": "近 12 月费用 $230,428,833（判定书 ~$310M），协议留存 $4,112,096（DefiLlama dailyRevenue 365d），净利 $600,000（判定书）；费用开关生效前 ENA 股东回报 = 0（2026Q3 观察点）",
     "status": "estimated",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   }
 }

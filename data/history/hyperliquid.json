@@ -2,16 +2,6 @@
   "protocol": "hyperliquid",
   "records": [
     {
-      "as_of": "2025-12-10",
-      "net_income": 834934903.17,
-      "daily_value": 2465542.0,
-      "pe": 8.825,
-      "ps": 8.825,
-      "shareholder_yield": 11.3318,
-      "net_margin": 100.0,
-      "_period": "daily"
-    },
-    {
       "as_of": "2025-12-11",
       "net_income": 835030218.34,
       "daily_value": 2378891.0,
@@ -3389,6 +3379,14 @@
       "pe": 19.7628,
       "ps": 19.5652,
       "shareholder_yield": 5.06,
+      "net_margin": 100.0
+    },
+    {
+      "as_of": "2026-12-19",
+      "net_income": 772987701,
+      "pe": 20.2591,
+      "ps": 20.0565,
+      "shareholder_yield": 4.936,
       "net_margin": 100.0
     }
   ]
