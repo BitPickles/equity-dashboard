@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T22:45:45.934289+00:00",
+  "updated_at": "2026-12-19T22:43:09.066385+00:00",
   "total": 322,
-  "active_count": 38,
+  "active_count": 37,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4773,7 +4773,7 @@
       "source": "Snapshot",
       "protocol": "Aave",
       "title": "[ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub",
-      "status": "active",
+      "status": "closed",
       "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0xe928120e03d540efa13cad5a04a0c0f70bc7b89f35238d3af3260c382ff7235e",
       "created": 1797363941,
       "end": 1797709541,
