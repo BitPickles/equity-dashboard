@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "current": {
-    "date": "2026-12-21",
-    "value": 0.1661,
-    "price": 46416.44,
-    "cost_200d": 67882.3,
-    "fitted_price": 191031.52,
-    "fitted_price_v2": 146614.17,
-    "ahr999_3d": 0.2165,
+    "date": "2026-12-22",
+    "value": 0.1563,
+    "price": 44995.41,
+    "cost_200d": 67763.82,
+    "fitted_price": 191201.62,
+    "fitted_price_v2": 146737.54,
+    "ahr999_3d": 0.2036,
     "status": "抄底区"
   },
   "history": [
@@ -51904,6 +51904,15 @@
       "fitted_price": 191031.52,
       "fitted_price_v2": 146614.17,
       "ahr999_3d": 0.2165
+    },
+    {
+      "date": "2026-12-22",
+      "close": 44995.41,
+      "ahr999": 0.1563,
+      "cost_200d": 67763.82,
+      "fitted_price": 191201.62,
+      "fitted_price_v2": 146737.54,
+      "ahr999_3d": 0.2036
     }
   ]
 }

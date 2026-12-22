@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T22:44:17.089920+00:00",
-  "total": 325,
+  "updated_at": "2026-12-22T22:44:04.008858+00:00",
+  "total": 326,
   "active_count": 31,
   "passed_count": 197,
   "tev_related": 56,
@@ -4803,7 +4803,7 @@
       "source": "Snapshot",
       "protocol": "Aave",
       "title": "[ARFC] Deploy remoteGSM for GHO on X Layer",
-      "status": "active",
+      "status": "closed",
       "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0x97fbbf6a43492e890cdd1ae0d40c9397bb46c5bf00a2a7f12613681410e7cd04",
       "created": 1797618968,
       "end": 1797964568,
@@ -4871,6 +4871,21 @@
       "tev_keywords": [],
       "summary_en": "[Ethereum] Spark Treasury - Spark Savings Treasury Adjustment",
       "summary_zh": "[Ethereum] Spark Treasury - Spark Savings Treasury Adjustment",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Aave",
+      "title": "[ARFC] Onboard USAT to the Aave App and Update Stable Vault Allocation",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0x246c963a8ae8d0a53703e4c8416a700f763c924411e14c2b44d5ff5c54bbe255",
+      "created": 1797954989,
+      "end": 1798300589,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "[ARFC] Onboard USAT to the Aave App and Update Stable Vault Allocation",
+      "summary_zh": "[ARFC] Onboard USAT to the Aave App and Update Stable Vault Allocation",
       "analysis_zh": "",
       "translation": "source"
     }
