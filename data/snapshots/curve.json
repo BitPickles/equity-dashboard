@@ -1,6 +1,6 @@
 {
   "protocol": "curve",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "income_statement": {
     "revenue": {
       "entity_type": "app",
@@ -24,13 +24,13 @@
       },
       "by_period": {
         "7d": {
-          "total_usd": 440001.0
+          "total_usd": 190580.0
         },
         "30d": {
-          "total_usd": 1573569.0
+          "total_usd": 1307627.0
         },
         "90d": {
-          "total_usd": 4912542.0
+          "total_usd": 4657315.0
         },
         "365d": {
           "total_usd": 15605589
@@ -66,7 +66,7 @@
         "mechanism": "veCRV 分红（FeeAllocator 90% admin fee）",
         "type": "yield",
         "usd_365d": 15605589,
-        "yield_percent": 7.0828,
+        "yield_percent": 7.3986,
         "note": "90% admin fee 兑换 crvUSD 分给 veCRV 锁仓持有人（裸 CRV 不参与）；名义 yield = 股东回报 / CRV 全市值，实际锁仓持有人更高（veCRV-only 口径）"
       }
     ],
@@ -74,42 +74,42 @@
       "destroy_usd_365d": null,
       "yield_usd_365d": 15605589,
       "destroy_yield_percent": null,
-      "yield_yield_percent": 7.0828,
+      "yield_yield_percent": 7.3986,
       "shareholder_returns_usd_365d": 15605589,
-      "shareholder_yield_percent": 7.0828
+      "shareholder_yield_percent": 7.3986
     },
     "by_period": {
       "7d": {
-        "revenue_usd": 440001.0,
-        "shareholder_returns_usd": 440001.0,
-        "destroy_usd": 440001.0,
+        "revenue_usd": 190580.0,
+        "shareholder_returns_usd": 190580.0,
+        "destroy_usd": 190580.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 10.4129,
-        "buyback_yield_percent": 10.4129,
+        "shareholder_yield_percent": 4.7113,
+        "buyback_yield_percent": 4.7113,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
         "source": "defillama"
       },
       "30d": {
-        "revenue_usd": 1573569.0,
-        "shareholder_returns_usd": 1573569.0,
-        "destroy_usd": 1573569.0,
+        "revenue_usd": 1307627.0,
+        "shareholder_returns_usd": 1307627.0,
+        "destroy_usd": 1307627.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 8.6893,
-        "buyback_yield_percent": 8.6893,
+        "shareholder_yield_percent": 7.5427,
+        "buyback_yield_percent": 7.5427,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
         "source": "defillama"
       },
       "90d": {
-        "revenue_usd": 4912542.0,
-        "shareholder_returns_usd": 4912542.0,
-        "destroy_usd": 4912542.0,
+        "revenue_usd": 4657315.0,
+        "shareholder_returns_usd": 4657315.0,
+        "destroy_usd": 4657315.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 9.0424,
-        "buyback_yield_percent": 9.0424,
+        "shareholder_yield_percent": 8.9548,
+        "buyback_yield_percent": 8.9548,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -120,8 +120,8 @@
         "shareholder_returns_usd": 15605589,
         "destroy_usd": 15605589,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 7.0828,
-        "buyback_yield_percent": 7.0828,
+        "shareholder_yield_percent": 7.3986,
+        "buyback_yield_percent": 7.3986,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -130,14 +130,14 @@
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 220330594,
+    "market_cap_usd": 210926531,
     "tvl_usd": 1808019756.5740514,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
-    "pe": 14.1187,
-    "ps": 14.1187,
+    "pe": 13.5161,
+    "ps": 13.5161,
     "pb": null,
     "ev_revenue": null,
     "payout_ratio": null
@@ -145,6 +145,6 @@
   "verification": {
     "method": "FeeAllocator 90/10：Community Fund Treasury crvUSD inflow × 9 反推 veCRV TEV 365d=15605589 · 增发成本 26000000（config.token_emission_cost）",
     "status": "verified",
-    "last_checked": "2026-12-23"
+    "last_checked": "2026-12-24"
   }
 }
