@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T22:40:50.172642+00:00",
+  "updated_at": "2026-12-26T22:45:44.891652+00:00",
   "total": 326,
-  "active_count": 28,
+  "active_count": 27,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4878,7 +4878,7 @@
       "source": "Snapshot",
       "protocol": "Aave",
       "title": "[ARFC] Onboard USAT to the Aave App and Update Stable Vault Allocation",
-      "status": "active",
+      "status": "closed",
       "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0x246c963a8ae8d0a53703e4c8416a700f763c924411e14c2b44d5ff5c54bbe255",
       "created": 1797954989,
       "end": 1798300589,
