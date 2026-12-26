@@ -1,0 +1,17 @@
+{
+  "name": "tev-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crypto3D dashboard static assets (build metadata helper)",
+  "scripts": {
+    "preinstall": "node scripts/build-meta.js",
+    "postinstall": "node scripts/build-meta.js",
+    "prepare": "node scripts/build-meta.js",
+    "prebuild": "node scripts/build-meta.js",
+    "build": "node scripts/build-meta.js",
+    "postbuild": "node scripts/build-meta.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
