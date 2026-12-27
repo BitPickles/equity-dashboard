@@ -1,26 +1,26 @@
 {
   "protocol": "jito",
-  "updated_at": "2026-12-26T22:37:52.000Z",
+  "updated_at": "2026-12-27T22:34:51.000Z",
   "data_sources": {
     "defillama": "jito",
     "coingecko": "jito-governance-token",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-27",
-    "price_usd": 0.16745,
-    "market_cap_usd": 92446392,
-    "daily_fees_usd": 58261,
-    "total30d_fees_usd": 5308041,
-    "total1y_fees_usd": 115456784
+    "date": "2026-12-28",
+    "price_usd": 0.162629,
+    "market_cap_usd": 89820215,
+    "daily_fees_usd": 163156,
+    "total30d_fees_usd": 5277985,
+    "total1y_fees_usd": 114920753
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 92446392,
+    "current_market_cap_usd": 89820215,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-26T22:37:52.000Z"
+    "calculated_at": "2026-12-27T22:34:51.000Z"
   }
 }

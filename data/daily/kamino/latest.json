@@ -1,26 +1,26 @@
 {
   "protocol": "kamino",
-  "updated_at": "2026-12-26T22:37:56.000Z",
+  "updated_at": "2026-12-27T22:34:54.000Z",
   "data_sources": {
     "defillama": "kamino",
     "coingecko": "kamino",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-27",
-    "price_usd": 0.01631502,
-    "market_cap_usd": 102902169,
-    "daily_fees_usd": 90752,
-    "total30d_fees_usd": 3542951,
-    "total1y_fees_usd": 57574011
+    "date": "2026-12-28",
+    "price_usd": 0.01719321,
+    "market_cap_usd": 108588052,
+    "daily_fees_usd": 90218,
+    "total30d_fees_usd": 3512122,
+    "total1y_fees_usd": 57491693
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 0,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": 0,
-    "current_market_cap_usd": 102902169,
+    "current_market_cap_usd": 108588052,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-26T22:37:56.000Z"
+    "calculated_at": "2026-12-27T22:34:54.000Z"
   }
 }
