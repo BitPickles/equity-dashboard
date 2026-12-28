@@ -1,26 +1,26 @@
 {
   "protocol": "sky",
-  "updated_at": "2026-12-27T22:35:11.000Z",
+  "updated_at": "2026-12-28T22:38:53.000Z",
   "data_sources": {
     "defillama": "sky",
     "coingecko": "sky",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-28",
-    "price_usd": 0.04432619,
-    "market_cap_usd": 1023594375,
-    "daily_fees_usd": 919047,
-    "total30d_fees_usd": 27187554,
-    "total1y_fees_usd": 378629047
+    "date": "2026-12-29",
+    "price_usd": 0.04456895,
+    "market_cap_usd": 1029200141,
+    "daily_fees_usd": 917562,
+    "total30d_fees_usd": 27190662,
+    "total1y_fees_usd": 378428900
   },
   "metrics": {
     "trailing_30d_shareholder_returns_usd": 8257731,
     "trailing_365d_shareholder_returns_usd": 147072404,
     "annualized_returns_usd": 99092772,
-    "current_market_cap_usd": 1023594375,
+    "current_market_cap_usd": 1029200141,
     "tev_yield": null,
     "return_yield_decimal": 0,
-    "calculated_at": "2026-12-27T22:35:11.000Z"
+    "calculated_at": "2026-12-28T22:38:53.000Z"
   }
 }

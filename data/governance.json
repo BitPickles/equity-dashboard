@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T22:45:44.891652+00:00",
-  "total": 326,
-  "active_count": 27,
+  "updated_at": "2026-12-28T22:46:14.696784+00:00",
+  "total": 327,
+  "active_count": 28,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4886,6 +4886,21 @@
       "tev_keywords": [],
       "summary_en": "[ARFC] Onboard USAT to the Aave App and Update Stable Vault Allocation",
       "summary_zh": "[ARFC] Onboard USAT to the Aave App and Update Stable Vault Allocation",
+      "analysis_zh": "",
+      "translation": "source"
+    },
+    {
+      "source": "Snapshot",
+      "protocol": "Aave",
+      "title": "[ARFC] Legacy Aave Versions and Fork Support Policy",
+      "status": "active",
+      "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0x5dfba8f9b5da17f034a6a4e1919762c55a022c455fcf2b567728f297d7de43ab",
+      "created": 1798477762,
+      "end": 1798823362,
+      "tev_related": false,
+      "tev_keywords": [],
+      "summary_en": "[ARFC] Legacy Aave Versions and Fork Support Policy",
+      "summary_zh": "[ARFC] Legacy Aave Versions and Fork Support Policy",
       "analysis_zh": "",
       "translation": "source"
     }
