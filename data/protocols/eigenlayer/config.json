@@ -35,7 +35,7 @@
     }
   ],
   "notes": "EigenLayer 作为再质押基础设施，当前 EIGEN 代币仅有治理功能。协议收入（AVS 费用）目前未分配给代币持有者。未来可能通过治理开启费用开关。",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "return_data": {
     "has_returns": false,
     "shareholder_yield_percent": 0,
@@ -59,10 +59,10 @@
   "market_data": {
     "tvl": 8717705308.933592,
     "tvl_updated": "2026-03-27T01:00:32.145Z",
-    "price_usd": 0.065927,
-    "circulating_market_cap": 70667815,
+    "price_usd": 0.065584,
+    "circulating_market_cap": 70300926,
     "circulating_supply": 1071928439.3404682,
-    "price_updated_at": "2026-12-28T22:35:30.817406+00:00"
+    "price_updated_at": "2026-12-29T22:31:03.063656+00:00"
   },
   "return_status": "none",
   "confidence_reason": {
