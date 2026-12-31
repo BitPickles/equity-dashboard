@@ -1,15 +1,15 @@
 {
   "protocol": "okb",
-  "updated_at": "2026-12-30T22:37:40.000Z",
+  "updated_at": "2026-12-31T22:34:40.000Z",
   "data_sources": {
     "defillama": "无（平台币/静态，专属脚本维护）",
     "coingecko": "okb",
     "note": "M0 僵尸数据重建 2026-08-02：数据来自 DefiLlama summary/fees + CoinGecko；TEV 机制字段保留原值（由专属 adapter 维护）"
   },
   "latest_record": {
-    "date": "2026-12-31",
-    "price_usd": 88.85,
-    "market_cap_usd": 1865915272,
+    "date": "2027-01-01",
+    "price_usd": 91.68,
+    "market_cap_usd": 1925311138,
     "daily_fees_usd": null,
     "total30d_fees_usd": null,
     "total1y_fees_usd": null
@@ -18,9 +18,9 @@
     "trailing_30d_shareholder_returns_usd": null,
     "trailing_365d_shareholder_returns_usd": null,
     "annualized_returns_usd": null,
-    "current_market_cap_usd": 1865915272,
+    "current_market_cap_usd": 1925311138,
     "tev_yield": null,
     "return_yield_decimal": null,
-    "calculated_at": "2026-12-30T22:37:40.000Z"
+    "calculated_at": "2026-12-31T22:34:40.000Z"
   }
 }
