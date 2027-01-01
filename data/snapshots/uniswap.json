@@ -1,6 +1,6 @@
 {
   "protocol": "uniswap",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "income_statement": {
     "revenue": {
       "entity_type": "app",
@@ -66,17 +66,17 @@
         "mechanism": "Firepit 销毁 UNI（fee switch → TokenJar → 0xdead）",
         "type": "destroy",
         "usd_365d": 18365812.03,
-        "yield_percent": 0.6271,
+        "yield_percent": 0.6484,
         "note": "销毁 = 回购性质 🟢：365d 0xdead 累计 4580003 UNI × 4.01 USD，排除一次性 100M UNI retroactive burn（2025-12-27）"
       }
     ],
     "summary": {
       "destroy_usd_365d": 18365812.03,
       "yield_usd_365d": null,
-      "destroy_yield_percent": 0.6271,
+      "destroy_yield_percent": 0.6484,
       "yield_yield_percent": null,
       "shareholder_returns_usd_365d": 18365812.03,
-      "shareholder_yield_percent": 0.6271
+      "shareholder_yield_percent": 0.6484
     },
     "by_period": {
       "7d": {
@@ -84,8 +84,8 @@
         "shareholder_returns_usd": 425060.0,
         "destroy_usd": 425060.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 0.7568,
-        "buyback_yield_percent": 0.7568,
+        "shareholder_yield_percent": 0.7825,
+        "buyback_yield_percent": 0.7825,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -96,8 +96,8 @@
         "shareholder_returns_usd": 1435580.0,
         "destroy_usd": 1435580.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 0.5964,
-        "buyback_yield_percent": 0.5964,
+        "shareholder_yield_percent": 0.6166,
+        "buyback_yield_percent": 0.6166,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -108,8 +108,8 @@
         "shareholder_returns_usd": 4707740.0,
         "destroy_usd": 4707740.0,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 0.6519,
-        "buyback_yield_percent": 0.6519,
+        "shareholder_yield_percent": 0.674,
+        "buyback_yield_percent": 0.674,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -120,8 +120,8 @@
         "shareholder_returns_usd": 18365812.03,
         "destroy_usd": 18365812.03,
         "yield_usd": 0.0,
-        "shareholder_yield_percent": 0.6271,
-        "buyback_yield_percent": 0.6271,
+        "shareholder_yield_percent": 0.6484,
+        "buyback_yield_percent": 0.6484,
         "dividend_yield_percent": 0.0,
         "payout_ratio": 1.0,
         "status": "active",
@@ -130,14 +130,14 @@
     }
   },
   "balance_sheet": {
-    "market_cap_usd": 2928806854,
+    "market_cap_usd": 2832598310,
     "tvl_usd": 3091182140.0588913,
     "treasury_usd": null,
     "debt_usd": null
   },
   "valuation": {
-    "pe": 159.4706,
-    "ps": 159.4706,
+    "pe": 154.2321,
+    "ps": 154.2321,
     "pb": null,
     "ev_revenue": null,
     "payout_ratio": 1.0
@@ -145,6 +145,6 @@
   "verification": {
     "method": "链上 365d UNI 转入 0xdead 累计 4580003 UNI（Etherscan logs，排除 >=10M 一次性事件）× 当前价 4.01 USD",
     "status": "verified",
-    "last_checked": "2027-01-01"
+    "last_checked": "2027-01-02"
   }
 }

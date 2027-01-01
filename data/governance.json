@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T22:46:14.696784+00:00",
+  "updated_at": "2027-01-01T22:41:07.382321+00:00",
   "total": 327,
-  "active_count": 28,
+  "active_count": 27,
   "passed_count": 197,
   "tev_related": 56,
   "monitored_protocols": 18,
@@ -4893,7 +4893,7 @@
       "source": "Snapshot",
       "protocol": "Aave",
       "title": "[ARFC] Legacy Aave Versions and Fork Support Policy",
-      "status": "active",
+      "status": "closed",
       "link": "https://snapshot.box/#/s:aavedao.eth/proposal/0x5dfba8f9b5da17f034a6a4e1919762c55a022c455fcf2b567728f297d7de43ab",
       "created": 1798477762,
       "end": 1798823362,
